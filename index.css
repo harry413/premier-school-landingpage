@@ -71,7 +71,7 @@ position: absolute;
   display: grid;
   grid-template-columns: 1.2fr 1fr 0.8fr;
   gap: 1.5rem;
-  padding: 3rem 5rem;
+  padding: 3rem 3rem;
   background: linear-gradient(135deg, #000E38, #3F186A);
   
 }
@@ -528,6 +528,22 @@ position: absolute;
 
 /* MOBILE OPTIMIZATION */
 @media (max-width: 600px) {
+
+  .hero {
+     padding: 3rem 0.5rem;
+  }
+  .appointment {
+    flex-direction: column;
+    width: full;
+  }
+  .appointment-text, .appointment img {
+    width: 100%;
+    height: auto;
+  }
+  .appointment img {
+     -webkit-mask-image: linear-gradient(to top, black 10%, transparent 100%);
+   mask-image: linear-gradient(to top, black 10%, transparent 100%);
+  }
   .footer-container {
     text-align: center;
   }
